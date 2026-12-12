@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>כל הכתבות - כל החדשות במקום אחד</title>
+<meta name="description" content="הכותרות מחמישה אתרי חדשות חרדיים במקום אחד, מתעדכן לבד">
+<meta name="theme-color" content="#12343b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2312343b'/><path d='M8 10h16M8 16h16M8 22h9' stroke='%23f2b33d' stroke-width='3' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Rubik:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#"><b>כל הכתבות</b><span>חמישה אתרים, עמוד אחד</span></a>
+    <label class="search"><span class="sr">חיפוש</span><input id="q" type="search" placeholder="חיפוש כתבה…"></label>
+    <div class="when"><span id="date"></span><span id="updated"></span></div>
+  </div>
+  <nav class="cats"><div class="wrap" id="cats"></div></nav>
+</header>
+<main class="wrap">
+  <div class="sources" id="sources" role="group" aria-label="בחירת אתר"></div>
+  <div id="view" aria-live="polite"><p class="empty">טוען את הכתבות…</p></div>
+</main>
+<footer><div class="wrap">האתר מציג כותרות ותקצירים קצרים עם קישור לכתבה המלאה. כל הזכויות על הכתבות והתמונות שמורות לאתרים המקוריים.</div></footer>
+<dialog id="story" aria-labelledby="story-title"></dialog>
+<script src="app.js"></script>
+</body>
+</html>
